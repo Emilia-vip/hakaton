@@ -1,0 +1,13 @@
+.knapp {
+width: 200px; 
+height: 100px; 
+color: white; 
+background-color: rgba(252, 93, 215, 0.833);
+margin-left:30px;
+
+} 
+nav {
+background-color: white;
+height: 150px;
+flex: 10px;
+}
