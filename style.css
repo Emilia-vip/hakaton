@@ -1,4 +1,5 @@
 .knapp {
+<<<<<<< HEAD
 width: 300px; 
 height: 100px; 
 color: rgb(255, 255, 255); 
@@ -31,3 +32,17 @@ img {
   margin-top: 0px;
   height:600px ;  
 }
+=======
+width: 200px; 
+height: 100px; 
+color: white; 
+background-color: rgba(252, 93, 215, 0.833);
+margin-left:30px;
+
+} 
+nav {
+background-color: white;
+height: 150px;
+flex: 10px;
+}
+>>>>>>> ebb7f9ca14902cb914afcc44190a2ca0bb434156
