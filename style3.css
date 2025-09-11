@@ -1,0 +1,28 @@
+button{ 
+width: 1600px; 
+height: 100px; 
+color: rgb(255, 255, 255); 
+background-color: rgba(251, 154, 228, 0.833);
+border: 2px solid rgb(249, 136, 207);
+} 
+
+body{body{
+background-color: rgb(255, 255, 255);
+}
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img{
+width: 500px;
+height: 680px;
+margin-top: -232px;
+
+}
+
+p{
+width: 700px;
+margin-left: 600px;
+font-size: 20px;
+}

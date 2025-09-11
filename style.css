@@ -1,0 +1,33 @@
+.knapp {
+width: 300px; 
+height: 100px; 
+color: rgb(255, 255, 255); 
+background-color: rgba(251, 154, 228, 0.833);
+margin-left:150px;
+margin-top: 13px;
+justify-content: center;
+border-radius: 15px;
+border: 2px solid rgb(249, 136, 207);
+} 
+.knapp:hover {
+  background: rgba(245, 107, 174, 0.604);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+nav {
+background-color: rgb(249, 136, 207);
+height: 130px;
+flex: 10px;
+}
+
+img {
+  display: block;
+  margin-top: 0px;
+  height:600px ;  
+}
